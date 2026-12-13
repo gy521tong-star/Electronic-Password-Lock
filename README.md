@@ -1,2 +1,25 @@
-# Electronic-Password-Lock
-Electronic password lock system with source code, circuit diagrams and documentation.
+# Electronic Password Lock
+
+基于 8051 单片机的电子密码锁设计与仿真。
+
+## 项目功能
+
+- 四位数字密码验证
+- 4×4 矩阵键盘输入
+- LCD1602 液晶显示
+- 密码修改及恢复默认密码
+- 连续三次错误锁定 10 秒
+- 蜂鸣器报警
+- 退格、清空及重新上锁
+
+## 开发环境
+
+- 编程语言：C
+- 开发工具：Keil
+- 仿真软件：Proteus
+- 仿真芯片：AT89C51
+- 时钟频率：12 MHz
+
+## 项目用途
+
+用于单片机课程设计、嵌入式系统学习及电路仿真。
