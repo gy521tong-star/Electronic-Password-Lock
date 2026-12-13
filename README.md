@@ -1,25 +1,58 @@
 # Electronic Password Lock
 
-基于 8051 单片机的电子密码锁设计与仿真。
+An embedded electronic password lock based on the 8051 microcontroller, developed in C and simulated using Proteus.
 
-## 项目功能
+## Features
 
-- 四位数字密码验证
-- 4×4 矩阵键盘输入
-- LCD1602 液晶显示
-- 密码修改及恢复默认密码
-- 连续三次错误锁定 10 秒
-- 蜂鸣器报警
-- 退格、清空及重新上锁
+- Four-digit PIN authentication
+- 4×4 matrix keypad input
+- LCD1602 real-time display
+- Password modification and reset
+- 10-second lockout after three failed attempts
+- Buzzer alarm
+- Input correction and automatic countdown
 
-## 开发环境
+## Development Environment
 
-- 编程语言：C
-- 开发工具：Keil
-- 仿真软件：Proteus
-- 仿真芯片：AT89C51
-- 时钟频率：12 MHz
+| Component | Specification |
+|-----------|---------------|
+| Microcontroller | AT89C51 |
+| Language | Embedded C |
+| IDE | Keil µVision |
+| Simulator | Proteus |
+| Clock Frequency | 12 MHz |
+| Display | LCD1602 |
 
-## 项目用途
+## Circuit Diagram
 
-用于单片机课程设计、嵌入式系统学习及电路仿真。
+![Circuit Diagram](circuit.png)
+
+## Simulation Results
+
+### Password Modification
+
+![Password Modification](pin-change.png)
+
+### Automatic Lockout
+
+![Automatic Lockout](lockout.png)
+
+## Getting Started
+
+1. Compile lock.c using Keil C51.
+2. Recreate the circuit in Proteus using the diagram.
+3. Load elock.hex into the microcontroller.
+4. Set the clock frequency to 12 MHz.
+5. Start the simulation.
+
+The default simulation PIN is 1234.
+
+## Project Files
+
+- [Source Code](lock.c)
+- [Compiled Firmware](elock.hex)
+- [Circuit Diagram](circuit.png)
+
+## License
+
+This project is licensed under the MIT License.
